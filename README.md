@@ -8,7 +8,20 @@
 
 Git 根目录：`/home/gawain/projects/life_story/03_code/app`。工程指导见上级 `../repo_readme_for_ai.md`。正式知识库：`/mnt/e/Syncthing/Gawain-Knowledge/20_Wikis/life_story/index.md`。
 
-当前无安装、启动或测试命令；`tests/` 保留为空目录。不要将空仓库检查视为产品验证。
+当前无安装、启动或测试命令，仓库中也没有 `tests/` 目录。可用以下命令核对仓库内容，但不要将空仓库检查视为产品验证：
+
+```bash
+git ls-files
+```
+
+## 目录导航
+
+| 路径 | 内容 |
+| --- | --- |
+| [`README.md`](README.md) | 本说明 |
+| [`AGENTS.md`](AGENTS.md) | 代码代理在本仓库内的工作规则 |
+| [`change_log.md`](change_log.md) | 兼容指针，工程变更记录统一写入仓库外的项目知识目录 |
+| `.gitignore` | 忽略密钥、数据、缓存等 |
 
 ## 数据和交付
 
